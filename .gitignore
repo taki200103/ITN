@@ -1,0 +1,29 @@
+# Bỏ qua thư mục cache
+cache/
+
+
+check2/
+
+
+# Bỏ qua thư mục check
+check/
+
+
+#bo qua onnx , tensorRT 
+
+onnx_models/
+
+tensorrt_models/
+
+
+# Bỏ qua thư mục __pycache__
+__pycache__/
+*/__pycache__/
+
+# Các file .pyc (compiled Python files)
+*.pyc
+*.pyo
+*.pyd
+
+# Bỏ qua thư mục .ipynb_checkpoints của Jupyter
+.ipynb_checkpoints/
